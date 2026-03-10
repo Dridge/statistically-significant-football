@@ -7,7 +7,7 @@
   <name>embeddedTomcatSample Maven Webapp</name>
   <url>http://maven.apache.org</url>
   <properties>
-    <tomcat.version>7.0.108</tomcat.version>
+    <tomcat.version>9.0.113</tomcat.version>
   </properties>
   <dependencies>
     <dependency>
